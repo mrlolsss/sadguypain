@@ -7,7 +7,6 @@ import { api } from '../lib/api';
 export default function Editorpages({
     post,
     onRequest,
-    onBack,
     onClose,
     onSaved,
 }) {
@@ -215,7 +214,7 @@ export default function Editorpages({
         }
     }
     return <main className="wrap main-content">
-      <button className="back-link" onClick={onBack}><IconArrowBadgeLeft size={17} />Home</button>
+       <button type="button" className="button button-outline" onClick={onClose}>Home</button>          
           <div className="modal-head">
             <div>
               <div className="eyebrow muted">Component List:</div>
