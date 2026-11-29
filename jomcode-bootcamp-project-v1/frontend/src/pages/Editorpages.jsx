@@ -214,6 +214,7 @@ export default function Editorpages({
         }
     }
     return <main className="wrap main-content">
+      <button type="button" onClick={onBack}>Back</button>
           <div className="modal-head">
             <div>
               <div className="eyebrow muted">Component List:</div>
