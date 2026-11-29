@@ -42,7 +42,11 @@ export default function App() {
   }, []);
   const visible = posts.filter(p => `${p.build_name} ${p.cpu} ${p.cpu_cooler} ${p.graphic_card} ${p.motherboard} ${p.ram} ${p.power_supply} ${p.storage_drive}`.toLowerCase().includes(query.toLowerCase()));
   const mine = post => session?.user?.id === post.author_id;
-  const openCreate = () => session ? setEditor({}) : setAuthOpen(true);
+  const openCreate = () => {
+    if (!session) return setAuthOpen(true);
+    setEditor(null);
+    navigate('/create');
+  };
   async function remove(post) {
     if (!window.confirm(`Delete “${post.build_name}”? This cannot be undone.`)) return;
     try {
