@@ -214,7 +214,7 @@ export default function Editorpages({
         }
     }
     return <main className="wrap main-content">
-       <button type="button" className="button button-outline" onClick={onClose}>Home</button>          
+       <button type="button" className="button button-outline" onClick={onClose}><IconArrowBadgeLeft size={12} />back</button>          
           <div className="modal-head">
             <div>
               <div className="eyebrow muted">Component List:</div>
