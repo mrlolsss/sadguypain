@@ -79,7 +79,7 @@ export default function PostList({
         {/* <div className="eyebrow muted">FRESH PERSPECTIVES</div> */}
         <h3>Latest PC build<span className="accent-period">.</span></h3>
       </div>
-      <button className="button button-outline new-post" onClick={onCreate}><IconCirclePlus size={20} /> New build</button>
+      {/* <button className="button button-outline new-post" onClick={onCreate}><IconCirclePlus size={20} /> New build</button> */}
     </div>
     <div className="toolbar">
       <div className="search-box">
