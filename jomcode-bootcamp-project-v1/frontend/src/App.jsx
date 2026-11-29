@@ -60,8 +60,9 @@ export default function App() {
     }
   }
   return <div className="app">
-    <Header session={session} onHome={() => {setSelected(null); navigate('/');}} onExplore={() => {
+    <Header session={session} onHome={() => {setSelected(null); setEditor(null); navigate('/');}} onExplore={() => {
       setSelected(null);
+      setEditor(null);
       setChatOpen(false);
       navigate('/');
     }} onChat={() => setChatOpen(true)} onSignIn={() => setAuthOpen(true)} />
@@ -70,7 +71,7 @@ export default function App() {
       path="/"
       element={selected ? 
       <PostDetail post={selected} isOwner={mine(selected)} onBack={() => setSelected(null)} onChat={() => setChatOpen(true)} onEdit={() => {setEditor(selected); navigate('/create');}} onDelete={() => remove(selected)} /> : <>
-      <Hero onCreate={() => session ? navigate('/create') : setAuthOpen(true)} onChat={() => setChatOpen(true)} />
+      <Hero onCreate={openCreate} onChat={() => setChatOpen(true)} />
       <PostList posts={visible} query={query} onQueryChange={setQuery} loading={loading} error={error} onCreate={openCreate} onSelect={setSelected} />
     </>}
     />
