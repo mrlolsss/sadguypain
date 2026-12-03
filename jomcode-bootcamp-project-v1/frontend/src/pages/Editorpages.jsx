@@ -228,25 +228,84 @@ export default function Editorpages({
               <label>Build name<input type="text" placeholder="name.." value={buildname} onChange={(e) => setBuildname(e.target.value)} required/></label>
               </div>
               <div className="part-row">
-              <label>CPU: {cpu ? ( <div className="pick-item"><span>{cpu}</span>{itemdetail[cpu] && <a className="detail-link" href={itemdetail[cpu]} target="_blank" rel="noreferrer">detail<IconArrowBadgeLeft size={12} /></a>}<button type="button" onClick={() => setCpu("")}>Remove</button></div>) : (<button type="button" onClick={() => setPickingcpu(true)}>+ Choose CPU</button>)}</label>
+              <label>CPU:</label>
+              {cpu ? (
+                <div className="pick-item">
+                  <span>{cpu}</span>
+                  {itemdetail[cpu] && <a className="detail-link" href={itemdetail[cpu]} target="_blank" rel="noreferrer">detail<IconArrowBadgeLeft size={12} /></a>}
+                  <button type="button" onClick={() => setCpu("")}>Remove</button>
+                </div>
+              ) : (
+                <button type="button" onClick={() => setPickingcpu(true)}>+ Choose CPU</button>
+              )}
               </div>
               <div className="part-row">
-              <label>CPU cooler: {cpucooler ? (<div className="pick-item"><span>{cpucooler}</span><button type="button" onClick={() => setCpucooler("")}>Remove</button></div>) : (<button type="button" onClick={() => setPickingcpucooler(true)}>+ Choose CPU cooler</button>)}</label>
+              <label>CPU cooler:</label>
+                {cpucooler ? (
+                <div className="pick-item">
+                  <span>{cpucooler}</span>
+                  <button type="button" onClick={() => setCpucooler("")}>Remove</button>
+                </div>
+              ) : (
+                <button type="button" onClick={() => setPickingcpucooler(true)}>+ Choose CPU cooler</button>
+              )}
               </div>
               <div className="part-row">
-              <label>Graphic card: {gpu ? (<div className="pick-item"><span>{gpu}</span>{itemdetail[gpu] && <a className="detail-link" href={itemdetail[gpu]} target="_blank" rel="noreferrer">detail<IconArrowBadgeLeft size={12} /></a>}<button type="button" onClick={() => setGpu("")}>Remove</button></div>) : (<button type="button" onClick={() => setPickinggpu(true)}>+ Choose graphic card</button>)}</label>
+              <label>Graphic card:</label>
+               {gpu ? (
+                <div className="pick-item">
+                  <span>{gpu}</span>
+                  {itemdetail[gpu] && <a className="detail-link" href={itemdetail[gpu]} target="_blank" rel="noreferrer">detail<IconArrowBadgeLeft size={12} /></a>}
+                  <button type="button" onClick={() => setGpu("")}>Remove</button>
+                </div>
+              ) : (
+                <button type="button" onClick={() => setPickinggpu(true)}>+ Choose graphic card</button>
+              )}
               </div>
               <div className="part-row"> 
-              <label>Motherboard: {mobo ? (<div className="pick-item"><span>{mobo}</span>{itemdetail[mobo] && <a className="detail-link" href={itemdetail[mobo]} target="_blank" rel="noreferrer">detail<IconArrowBadgeLeft size={12} /></a>}<button type="button" onClick={() => setMobo("")}>Remove</button></div>) : (<button type="button" onClick={() => setPickingmobo(true)}>+ Choose motherboard</button>)}</label>
+              <label>Motherboard:</label>
+               {mobo ? (
+                <div className="pick-item">
+                  <span>{mobo}</span>
+                  {itemdetail[mobo] && <a className="detail-link" href={itemdetail[mobo]} target="_blank" rel="noreferrer">detail<IconArrowBadgeLeft size={12} /></a>}
+                  <button type="button" onClick={() => setMobo("")}>Remove</button>
+                </div>
+              ) : (
+                <button type="button" onClick={() => setPickingmobo(true)}>+ Choose motherboard</button>
+              )}
               </div>
               <div className="part-row">
-              <label>RAM: {ram ? (<div className="pick-item"><span>{ram}</span><button type="button" onClick={() => setRam("")}>Remove</button></div>) : (<button type="button" onClick={() => setPickingram(true)}>+ Choose RAM</button>)}</label>
+              <label>RAM:</label>
+               {ram ? (
+                <div className="pick-item">
+                  <span>{ram}</span>
+                  <button type="button" onClick={() => setRam("")}>Remove</button>
+                </div>
+              ) : (
+                <button type="button" onClick={() => setPickingram(true)}>+ Choose RAM</button>
+              )}
               </div>
               <div className="part-row">
-              <label>Storage drive: {storage ? (<div className="pick-item"><span>{storage}</span><button type="button" onClick={() => setStorage("")}>Remove</button></div>) : (<button type="button" onClick={() => setPickingstorage(true)}>+ Choose storage drive</button>)}</label>
+              <label>Storage drive:</label>
+               {storage ? (
+                <div className="pick-item">
+                  <span>{storage}</span>
+                  <button type="button" onClick={() => setStorage("")}>Remove</button>
+                </div>
+              ) : (
+                <button type="button" onClick={() => setPickingstorage(true)}>+ Choose storage drive</button>
+              )}
               </div>
               <div className="part-row">
-              <label>Casing: {casing ? (<div className="pick-item"><span>{casing}</span><button type="button" onClick={() => setCasing("")}>Remove</button></div>) : (<button type="button" onClick={() => setPickingcasing(true)}>+ Choose casing</button>)}</label>
+              <label>Casing:</label>
+               {casing ? (
+                <div className="pick-item">
+                  <span>{casing}</span>
+                  <button type="button" onClick={() => setCasing("")}>Remove</button>
+                </div>
+              ) : (
+                <button type="button" onClick={() => setPickingcasing(true)}>+ Choose casing</button>
+              )}
               </div>
               <p className="warning">{sockets[cpu] && sockets[mobo] && (sockets[cpu] !== sockets[mobo] ? "Warning: !!!incompatible CPU and motherboard (wrong socket)" : "")}</p>
               <p className="warning">{ramtype[mobo] && ramtype[ram] && (ramtype[mobo] !== ramtype[ram] ? "Warning: !!!incompatible RAM and motherboard — match DDR4 or DDR5" : "")}</p>
