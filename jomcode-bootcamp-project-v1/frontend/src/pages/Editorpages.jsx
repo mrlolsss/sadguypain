@@ -309,7 +309,7 @@ export default function Editorpages({
               </div>
               <p className="warning">{sockets[cpu] && sockets[mobo] && (sockets[cpu] !== sockets[mobo] ? "Warning: !!!incompatible CPU and motherboard (wrong socket)" : "")}</p>
               <p className="warning">{ramtype[mobo] && ramtype[ram] && (ramtype[mobo] !== ramtype[ram] ? "Warning: !!!incompatible RAM and motherboard — match DDR4 or DDR5" : "")}</p>
-              <h3>Total Wattage: {totalwattage}W</h3>
+              <h3 className="part-row">Total Wattage: {totalwattage}W</h3>
               <p className="totalwatt">{watts[psu] === 0 ? "select power supply.." : totalwattage <= watts[psu] ? "Power Supply: good to go" : "Power Supply: too weak! select Power Supply with more wattage"}</p>
               <div className="part-row">
               <label>Power supply</label>
