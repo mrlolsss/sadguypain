@@ -41,7 +41,7 @@
 
 .pick-item {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   gap: 0.65rem;
   flex-wrap: wrap;
 }
