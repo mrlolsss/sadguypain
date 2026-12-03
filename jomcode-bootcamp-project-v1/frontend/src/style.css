@@ -33,7 +33,7 @@
 .part-row {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
+  align-items: center;
   gap: 0.45rem;
   margin-bottom: 1rem;
 }
