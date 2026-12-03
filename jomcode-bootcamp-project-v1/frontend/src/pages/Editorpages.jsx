@@ -228,9 +228,9 @@ export default function Editorpages({
               <label>Build name<input type="text" placeholder="name.." value={buildname} onChange={(e) => setBuildname(e.target.value)} required/></label>
               </div>
               <div className="part-row">
-              <label>CPU:</label>
-              {cpu ? (
-                <div className="pick-item"><span>{cpu}</span>
+              <label>CPU:</label>              {cpu ? (
+                <div className="pick-item">
+                  <span>{cpu}</span>
                   {itemdetail[cpu] && <a className="detail-link" href={itemdetail[cpu]} target="_blank" rel="noreferrer">detail<IconArrowBadgeLeft size={12} /></a>}
                   <button type="button" onClick={() => setCpu("")}>Remove</button>
                 </div>
