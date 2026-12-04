@@ -312,7 +312,7 @@ export default function Editorpages({
               <h3 className="part-row">Total Wattage: {totalwattage}W</h3>
               <p className="totalwatt part-row">{watts[psu] === 0 ? "select power supply.." : totalwattage <= watts[psu] ? "Power Supply: good to go" : "Power Supply: too weak! select Power Supply with more wattage"}</p>
               <div className="part-row">
-              <label>Power supply</label>
+              <label>Power supply:</label>
                {psu ? (
                 <div className="pick-item">
                   <span>{psu}</span>
